@@ -1,34 +1,96 @@
-# Stallone Phiri — Personal Portfolio Website
+# Stallone Phiri | Personal Portfolio
 
-A responsive personal portfolio and professional-brand website built with HTML5, CSS3 and vanilla JavaScript.
+**Leadership • Technology • Entrepreneurship • Community Impact**
 
-## Project structure
+Welcome to my personal portfolio repository.
 
-- `index.html` — page content and semantic structure
-- `css/style.css` — visual design, layout and responsive breakpoints
-- `js/script.js` — mobile navigation and dynamic copyright year
-- `assets/` — place your portrait, CV PDF and other media here
+This project showcases my professional background, leadership experience, digital skills, entrepreneurial journey, and commitment to creating meaningful social and economic impact.
 
-## Run locally
+The portfolio is designed to establish a professional digital presence, connect with opportunities, and provide a central platform for sharing my work, experience, and initiatives.
 
-1. Extract the project folder.
-2. Open the folder in Visual Studio Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
-4. Edit the content and replace all placeholders before publishing.
+## About Me
 
-## Personalisation checklist
+I am a leadership-oriented professional with a background in organisational leadership, hospitality management, digital technology, entrepreneurship, and community development.
 
-- [ ] Replace the portrait placeholder with a professional photograph.
-- [ ] Confirm the biography and career history.
-- [ ] Add exact previous employer names, roles and dates.
-- [ ] Replace `your.email@example.com` with your professional email.
-- [ ] Replace generic LinkedIn links with your actual profile URL.
-- [ ] Add a current CV PDF in `assets/` and link it from the contact section.
-- [ ] Add official SporeNest Farms links and project photographs.
-- [ ] Add any verified awards, publications or additional qualifications.
+My interests lie at the intersection of leadership, innovation, sustainable enterprise development, and digital transformation.
 
-## Notes
+I am particularly passionate about using knowledge, technology, and entrepreneurship to create opportunities, empower communities, and contribute to sustainable development.
 
-The current version intentionally does not invent contact details, awards, employment dates or external profile URLs. The contact area is a set of direct links, not a server-backed contact form. A working form would require a form service or backend.
+## Portfolio Features
 
-The website uses Google Fonts (Manrope and DM Sans), so those fonts load when the visitor has an internet connection. System sans-serif fallbacks are provided.
+- **Professional Introduction:** An overview of my background, professional identity, and aspirations.
+- **About Me:** My education, interests, values, and professional journey.
+- **Professional Experience:** An overview of my leadership and management experience.
+- **Entrepreneurship:** An introduction to my entrepreneurial interests and SporeNest Farms.
+- **Community Impact:** My involvement in initiatives focused on empowerment and community development.
+- **Skills and Expertise:** An overview of my professional, leadership, and digital competencies.
+- **Insights:** A space for sharing ideas, reflections, and professional perspectives.
+- **Contact:** Ways to connect and explore professional opportunities.
+
+## Technologies Used
+
+This website is developed using:
+
+- HTML5 – Website structure and content.
+- CSS3 – Styling, layout, and responsive design.
+- JavaScript – Interactive functionality.
+- Google Fonts – Typography.
+
+## Project Structure
+
+```text
+stallone-phiri-portfolio/
+│
+├── index.html
+├── README.md
+│
+├── css/
+│   └── style.css
+│
+└── js/
+    └── script.js
+```
+
+## Running the Project Locally
+
+To view the portfolio on your computer:
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/stallone-phiri/stallone-phiri-portfolio.git
+   ```
+
+2. Open the project folder in Visual Studio Code.
+
+3. Open `index.html` in your browser, or use the Live Server extension in VS Code.
+
+## Deployment
+
+This portfolio is designed for deployment through **GitHub Pages**.
+
+Once GitHub Pages is enabled in the repository settings, the website can be accessed through:
+
+`https://stallone-phiri.github.io/stallone-phiri-portfolio/`
+
+## Future Improvements
+
+Planned improvements include:
+
+- Adding a downloadable professional CV.
+- Expanding the portfolio with selected projects and achievements.
+- Integrating a functional contact form.
+- Connecting a custom domain.
+- Improving accessibility and performance.
+
+## Connect With Me
+
+I welcome professional connections, collaborations, learning opportunities, and conversations around leadership, technology, entrepreneurship, and community development.
+
+- Email: phiristallonecj@gmail.com
+
+---
+
+*Built with purpose, driven by innovation, and committed to meaningful impact.*
+
+© Stallone Phiri. All rights reserved.
