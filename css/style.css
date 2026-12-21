@@ -576,38 +576,218 @@ h1 em, h2 em {
     letter-spacing: .13em;
     writing-mode: vertical-rl;
 }
+/* =================================
+   PURPOSE & SOCIAL IMPACT SECTION
+================================= */
+
+.impact-section {
+    padding: 100px 0;
+    overflow: hidden;
+}
+
 .impact-layout {
     display: grid;
-    grid-template-columns: .9fr 1.1fr;
-    gap: 90px;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
 }
+
+/* LEFT STATIC CONTENT */
+
+.impact-heading {
+    width: 100%;
+}
+
+.impact-heading .eyebrow {
+    margin-bottom: 20px;
+}
+
+.impact-heading h2 {
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    line-height: 1.15;
+    margin: 0;
+}
+
+.impact-heading h2 em {
+    font-style: italic;
+}
+
+/* RIGHT CONTENT */
+
 .impact-content {
-    padding-top: 8px;
+    width: 100%;
+    min-width: 0;
 }
+
 .impact-content .lead {
-    max-width: 570px;
+    margin-bottom: 35px;
+    line-height: 1.8;
 }
-.impact-points {
-    margin-top: 32px;
-    border-top: 1px solid var(--line);
+
+/* SLIDER */
+
+.impact-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
 }
-.impact-points > div {
-    display: grid;
-    grid-template-columns: 45px 1fr;
-    gap: 12px; padding: 17px 0;
-    border-bottom: 1px solid var(--line);
+
+.impact-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.7s ease-in-out;
+    will-change: transform;
 }
-.impact-points span {
-    color: var(--gold);
-    font: 700 12px var(--font-display);
+
+.impact-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 25px 10px;
 }
-.impact-points p {
-    margin: 0; color: var(--muted);
-    font-size: 12px;
+
+.slide-number {
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #c49a45;
 }
-.impact-points strong {
-    color: var(--ink);
-    font: 700 14px var(--font-display);
+
+.slide-content {
+    flex: 1;
+}
+
+.slide-content h3 {
+    font-size: 1.35rem;
+    margin: 0 0 12px;
+}
+
+.slide-content p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin: 0;
+    color: #666;
+}
+
+/* SLIDER CONTROLS */
+
+.slider-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.slider-controls button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #c49a45;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.slider-controls button:hover {
+    background: #c49a45;
+    color: #fff;
+}
+
+.slider-dots {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.slider-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.slider-dot.active {
+    width: 25px;
+    border-radius: 10px;
+    background: #c49a45;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 992px) {
+    .impact-layout {
+        gap: 40px;
+    }
+
+    .impact-heading h2 {
+        font-size: 2.7rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .impact-section {
+        padding: 70px 0;
+    }
+
+    .impact-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .impact-heading h2 {
+        font-size: 2.5rem;
+    }
+
+    .impact-content {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .impact-slide {
+        gap: 15px;
+        padding: 20px 5px;
+    }
+
+    .slide-number {
+        font-size: 2.2rem;
+    }
+
+    .slide-content h3 {
+        font-size: 1.1rem;
+    }
+
+    .slide-content p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .impact-slide {
+        gap: 15px;
+        padding: 20px 10px;
+    }
+
+    .slide-number {
+        font-size: 2rem;
+    }
+
+    .slide-content h3 {
+        font-size: 1.05rem;
+    }
+
+    .slide-content p {
+        font-size: 0.88rem;
+    }
 }
 .skills-grid {
     display: grid;
