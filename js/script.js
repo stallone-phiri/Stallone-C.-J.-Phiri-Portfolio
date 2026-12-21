@@ -17,6 +17,7 @@ if (menuToggle && primaryNav) {
   });
 }
 
+
 document.addEventListener('DOMContentLoaded', () => {
 
     const slider = document.querySelector('.impact-slider');
@@ -106,7 +107,6 @@ document.addEventListener('DOMContentLoaded', () => {
     startAutoSlide();
 
 });
-
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
